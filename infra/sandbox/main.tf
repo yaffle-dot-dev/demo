@@ -5,7 +5,9 @@ terraform {
   required_version = ">= 1.0"
 
   required_providers {
-    null = {
+    # Fixture for yaffle-dot-dev/yaffle#289: an unbalanced } and "quote in a comment.
+    /* google = { source = "hashicorp/google" } */
+    null = { // trailing } comment
       source  = "hashicorp/null"
       version = "~> 3.0"
     }
