@@ -1,4 +1,4 @@
-# Regression fixture for yaffle-dot-dev/yaffle#289: Yaffle must read providers from
+# Regression fixture for yaffle-dot-dev/yaffle#289 (routed to the pr-289 preview): Yaffle must read providers from
 # parsed Terraform blocks. Nothing below declares a provider.
 locals {
   # Same shape as lamalex/russet infra/load-controller/trust.tf: "Resource" ends in "source".
